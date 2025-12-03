@@ -90,6 +90,8 @@ Exceptions to this rule can be made in the case of parts of the game that intent
 
 ## Original Species
 
+**We are currently in a roundstart species freeze. This means that, while contributors are still free to submit prs for new roundstart species, they will not be merged until the end of the freeze. Ghost role species are still fair game!**
+
 Impstation has a number of original species, and we have a moderately strict criteria for what constitutes an acceptable roundstart species. While we don't fully adhere to the Wizden species guidelines, they're a good place to start.
 
 Roundstart species (thaven, decapoids, kodepiiae) should be mechanically unique to each other, and avoid overlap between gameplay identity. This doesn't necessarily mean that each species should be 'hard mode', but they should be distinct in how they are played. Every upside should come with a downside.
