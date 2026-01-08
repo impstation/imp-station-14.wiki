@@ -2,6 +2,7 @@
 * Any additions you make to a non-Impstation file should include comments in the code denoting it as an Impstation change. Doing so prevents these changes from being lost in upstream merge conflicts.
 * Ensure that your changelog is formatted as provided in the PR template. Only player-facing changes need a changelog. Ask for help if you need it!
 * If you're porting something from an existing author, make sure they're included as a co-author. The easiest way to do this is by cherry-picking.
+* **Make sure to test your PR in game!!!**
 
 # YAML
 * Avoid obsolete components where possible to ensure code readability.
