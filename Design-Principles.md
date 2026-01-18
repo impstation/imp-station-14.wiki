@@ -88,6 +88,8 @@ We do not allow references to a contributor's original characters with the inten
 
 Exceptions to this rule can be made in the case of parts of the game that intentionally focus on worldbuilding, such as books. In the case of more general contributions like plushies or lobby art, particular characters should be presented in a generic context, where the character themself is secondary to the circumstances and tone of their environment.
 
+All contributions of this nature must be created by a member of the Impstation community. Any material deemed a vanity contribution that contains content created by an individual outside the community may be closed by project maintainers.
+
 ## Original Species
 
 **We are currently in a roundstart species freeze. This means that, while contributors are still free to submit prs for new roundstart species, they will not be merged until the end of the freeze. Ghost role species are still fair game!**
