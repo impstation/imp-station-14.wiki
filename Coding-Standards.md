@@ -174,8 +174,8 @@ An example of a well documented function from `AnimalHusbandrySystemImp.cs`
     /// Handles growing an infant by deleting the current mob and making a new one
     /// This also transfers the previous components to the new mob
     /// </summary>
-    /// <param name="_infant"></param>
-    /// <returns></returns>
+    /// <param name="_infant">The infant that will be aging</param>
+    /// <returns>Whether the infant was successfully grown or not. If this returns false then likely there is something wrong</returns>
     private bool AdvanceStage(Entity<ImpInfantComponent> infant)
     {
         bool isAdult = false;
