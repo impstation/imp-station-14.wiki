@@ -4,7 +4,26 @@ Our own Coding Standards also inherit from Upstreams somewhat, so please be sure
 https://docs.spacestation14.com/en/general-development/codebase-info/conventions.html
 
 # General notes
-* Any additions you make to a non-Impstation file should include comments in the code denoting it as an Impstation change. Doing so prevents these changes from being lost in upstream merge conflicts.
+* Any additions you make to a non-Impstation file should include comments in the code denoting it as an Impstation change. Doing so prevents these changes from being lost in upstream merge conflicts. The two ways it can be done depend on how much is changed;
+
+If it's a single line change
+```YAML
+  - type: Speech
+    speechSounds: Monkey
+    speechVerb: Monkey
+    allowedEmotes: ['Scream', 'Laugh'] # Imp Edit
+```
+
+If it's a multi line change
+```YAML
+# Imp Edit Start
+  - type: Speech
+    speechSounds: Monkey
+    speechVerb: Monkey
+    allowedEmotes: ['Scream', 'Laugh'] 
+# Imp Edit End
+```
+
 * Ensure that your changelog is formatted as provided in the PR template. Only player-facing changes need a changelog. Ask for help if you need it!
 * If you're porting something from an existing author, make sure they're included as a co-author. The easiest way to do this is by cherry-picking.
 * **Make sure to test your PR in game!!!**
