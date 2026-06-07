@@ -28,7 +28,7 @@ All code should be thoroughly inspected and assessed for flaws.
 
 ### Simple checks
 
-
+Make sure all code within a PR follows the [Impstation Coding Standards](https://github.com/impstation/imp-station-14/wiki/Coding-Standards) as closely as possible.
 
 ### File Organisation
 
@@ -78,7 +78,7 @@ DoSomeShit(foo.Bar);
 // ... etc
 ```
 
-This is an example _without_ a guard clause, involving wrapping the code within the if statement. while largely this can function the same, stopping the inner code running, when these if statements start to get nested within eachother it risks it becoming unreadable and more difficult to work with.
+This is an example _without_ a guard clause, involving wrapping the code within the if statement. while largely this can function the same, stopping the inner code running, when these if statements start to get nested within each other it risks it becoming unreadable and more difficult to work with.
 
 ```
 if (condition)
@@ -89,4 +89,12 @@ if (condition)
 }
 ```
 
+### Code Readability
+
+Given the projects open source nature, code readability is highly important. Things that should be done to aid this are;
+
+* Split larger systems into separated files
+
 # Mapping
+
+You think i know mapping?
