@@ -3,6 +3,11 @@ Our own Coding Standards also inherit from Upstreams somewhat, so please be sure
 
 https://docs.spacestation14.com/en/general-development/codebase-info/conventions.html
 
+# Coding Resources
+
+* [Slarti's SS14 Guide](https://hackmd.io/@Slart/S1hsoGFm1l)
+* [SS14 Documentation](docs.spacestation14.com)
+
 # General notes
 * Any additions you make to a non-Impstation file should include comments in the code denoting it as an Impstation change. Doing so prevents these changes from being lost in upstream merge conflicts. The two ways it can be done depend on how much is changed;
 
@@ -233,7 +238,7 @@ An example of a well documented function from `AnimalHusbandrySystemImp.cs`
     }
 ```
 
-# TODOs
+## TODOs
 TODO can be tempting things to put in your code as they're very good on keeping notes on things that need to be done.
 
 HOWEVER
@@ -241,6 +246,40 @@ HOWEVER
 Avoid placing in TODOs and leaving them there wherever possible. While these are good for letting people know what needs to be worked on as well as the issues with code it also leads to the insurmountable tech debt that SS14 is currently build upon. Glancing within Robust and certain other core files of the game it's very easy to find plenty of TODOs that amount to just "Redo this entire thing."
 
 If you find yourself in a position where you NEED to leave a TODO in a project due to issues you are having, *ASK ABOUT IT IN DISCORD.* It is better to squash a TODO *BEFORE* it can be merged into the codebase rather than some unknown time after. The same applies to adding in code with the express purpose of reworking it in a future project. Any code you are attempting to PR should be code that you are satisfied with calling "Finished" and should not be code you are hoping someone else will fix one day.
+
+## General Coding
+
+### Small Catches
+* No Magic Numbers (All Numbers _must_ be done through a variable)
+* Use `Entity<Component>` when passing around Components in functions
+* Any player facing text should use localization
+* Use `LocId` instead of `string` for localization so they are validated
+
+### Guard Clauses
+
+Guard Clauses are the act of avoiding wrapping code within an if statement and instead using an if statement to cut off code _where possible._
+
+This example is _with_ a guard clause, the if statement exist as two lines that run before the code does and call a return if the condition is met, resulting in the proceeding code not running.
+
+```
+if (!condition)
+  return;
+
+var foo = ent.Comp;
+DoSomeShit(foo.Bar);
+// ... etc
+```
+
+This is an example _without_ a guard clause, involving wrapping the code within the if statement. while largely this can function the same, stopping the inner code running, when these if statements start to get nested within each other it risks it becoming unreadable and more difficult to work with.
+
+```
+if (condition)
+{
+  var foo = ent.Comp;
+  DoSomeShit(foo.Bar);
+  // ... etc
+}
+```
 
 ***
 For questions, assistance, debugging etc. feel free to ping any of the development help roles in Discord.
