@@ -1,1 +1,1 @@
-Welcome to the imp-station-14 wiki!
+WIKI DEPRECATED, please see our [docs repo](https://docs.impstation.gay/)
